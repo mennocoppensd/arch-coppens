@@ -318,7 +318,26 @@ a { text-underline-offset: 4px; }
 .admin-list img, .admin-photos > img, .admin-thumbs img { width: 72px; height: 52px; object-fit: cover; background: var(--paper); }
 .admin-form { gap: 16px; }
 .admin-form fieldset { border: 1px solid var(--line); padding: 14px; display: grid; gap: 10px; }
-.check { display: flex; gap: 8px; align-items: center; }
+.admin-form label.check {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  width: fit-content;
+}
+.admin-form input[type="checkbox"] {
+  width: 16px;
+  height: 16px;
+  margin: 0;
+  padding: 0;
+  flex: none;
+  accent-color: var(--ink);
+}
+.admin-form fieldset:has(.check) {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px 18px;
+}
+.admin-form fieldset:has(.check) legend { width: 100%; }
 .admin-thumbs { display: flex; flex-wrap: wrap; gap: 10px; }
 .admin-thumbs figure { margin: 0; display: grid; gap: 4px; }
 .color-row { grid-template-columns: 180px 56px 1fr; align-items: center; }

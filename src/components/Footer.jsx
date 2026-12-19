@@ -10,7 +10,6 @@ export default function Footer({ footer, onNavigate }) {
         <a href={`mailto:${footer.email}`}>{footer.email}</a>
       </div>
       <button onClick={() => onNavigate('contact')}>contact</button>
-      <button onClick={() => onNavigate('beheer')}>beheer</button>
     </footer>
   )
 }
