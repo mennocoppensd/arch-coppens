@@ -1,0 +1,881 @@
+[
+  {
+    "code": "DB134",
+    "cat": [
+      "particulier",
+      "interieur"
+    ],
+    "cover": "thumb/01.jpg",
+    "photos": [
+      "gal/01-01.jpg",
+      "gal/01-02.jpg",
+      "gal/01-03.jpg"
+    ],
+    "text": "programma: appartement\nbouwheer: privé\nlocatie: Meise",
+    "note": "Voorfoto en 3 galerijbeelden"
+  },
+  {
+    "code": "M23",
+    "cat": [
+      "particulier"
+    ],
+    "cover": "thumb/02.jpg",
+    "photos": [
+      "gal/02-01.jpg",
+      "gal/02-02.jpg",
+      "gal/02-03.jpg",
+      "gal/02-04.jpg",
+      "gal/02-05.jpg",
+      "gal/02-06.jpg",
+      "gal/02-07.jpg"
+    ],
+    "text": "programma: Eengezinswoning\nbouwheer: privé\nlocatie: Asse",
+    "note": "Voorfoto en 7 galerijbeelden"
+  },
+  {
+    "code": "V43",
+    "cat": [
+      "particulier",
+      "interieur"
+    ],
+    "cover": "thumb/03.jpg",
+    "photos": [
+      "gal/03-01.jpg",
+      "gal/03-02.gif",
+      "gal/03-03.jpg",
+      "gal/03-04.jpg"
+    ],
+    "text": "programma: inrichting zolder\nbouwheer: privé\nlocatie: Jette",
+    "note": "Voorfoto en 4 galerijbeelden"
+  },
+  {
+    "code": "DRT17",
+    "cat": [
+      "particulier",
+      "interieur"
+    ],
+    "cover": "thumb/04.jpg",
+    "photos": [
+      "gal/04-01.jpg",
+      "gal/04-02.jpg",
+      "gal/04-03.jpg"
+    ],
+    "text": "programma: ontwerp tv-meubel\nbouwheer: privé\nlocatie: Asse",
+    "note": "Voorfoto en 3 galerijbeelden"
+  },
+  {
+    "code": "F160",
+    "cat": [
+      "commercieel"
+    ],
+    "cover": "thumb/05.jpg",
+    "photos": [
+      "gal/05-01.jpg",
+      "gal/05-02.jpg",
+      "gal/05-03.jpg",
+      "gal/05-04.jpg",
+      "gal/05-05.jpg",
+      "gal/05-06.jpg",
+      "gal/05-07.jpg",
+      "gal/05-08.jpg"
+    ],
+    "text": "programma: bedrijfsgebouw\nbouwheer: privé\nbouwjaar: 2021\nlocatie: Meise\n\nIn uitvoering\nProjectarchitect: Bjorn Pieters",
+    "note": "Voorfoto en 8 galerijbeelden"
+  },
+  {
+    "code": "S82",
+    "cat": [
+      "particulier"
+    ],
+    "cover": "thumb/06.jpg",
+    "photos": [
+      "gal/06-01.jpg",
+      "gal/06-02.jpg",
+      "gal/06-03.jpg",
+      "gal/06-04.jpg",
+      "gal/06-05.jpg",
+      "gal/06-06.jpg"
+    ],
+    "text": "programma: eengezinswoning\nbouwheer: privé\nlocatie: Wemmel",
+    "note": "Voorfoto en 6 galerijbeelden"
+  },
+  {
+    "code": "DL26",
+    "cat": [
+      "particulier"
+    ],
+    "cover": "thumb/07.jpg",
+    "photos": [
+      "gal/07-01.jpg",
+      "gal/07-02.jpg",
+      "gal/07-03.jpg",
+      "gal/07-04.jpg",
+      "gal/07-05.jpg"
+    ],
+    "text": "programma: eengezinswoning\nbouwheer: privé\nlocatie: Opwijk\n\nIn uitvoering\nProjectarchitect: Bjorn Pieters",
+    "note": "Voorfoto en 5 galerijbeelden"
+  },
+  {
+    "code": "E235",
+    "cat": [
+      "collectief",
+      "commercieel"
+    ],
+    "cover": "thumb/08.jpg",
+    "photos": [
+      "gal/08-01.jpg",
+      "gal/08-02.jpg",
+      "gal/08-03.jpg",
+      "gal/08-04.jpg",
+      "gal/08-05.jpg",
+      "gal/08-06.jpg",
+      "gal/08-07.jpg",
+      "gal/08-08.jpg"
+    ],
+    "text": "programma: bedrijfsgebouw met appartementen\nbouwheer: privé\nlocatie: Roosdaal\n\nIn uitvoering\nProjectarchitect: Bjorn Pieters",
+    "note": "Voorfoto en 8 galerijbeelden"
+  },
+  {
+    "code": "DK3",
+    "cat": [
+      "particulier"
+    ],
+    "cover": "thumb/09.jpg",
+    "photos": [
+      "gal/09-01.jpg",
+      "gal/09-02.jpg"
+    ],
+    "text": "programma: eengezinswoning\nbouwheer: privé\nlocatie: Asse\n\nIn uitvoering\nProjectarchitect: Laurent Deno",
+    "note": "Voorfoto en 2 galerijbeelden"
+  },
+  {
+    "code": "L55",
+    "cat": [
+      "particulier"
+    ],
+    "cover": "thumb/10.jpg",
+    "photos": [
+      "gal/10-01.jpg",
+      "gal/10-02.jpg",
+      "gal/10-03.jpg",
+      "gal/10-04.jpg",
+      "gal/10-05.jpg"
+    ],
+    "text": "programma: eengezinswoning\nbouwheer: privé\nbouwjaar: 2020\nlocatie: Asse\n\nProjectarchitect: Laurent Deno",
+    "note": "Voorfoto en 5 galerijbeelden"
+  },
+  {
+    "code": "CD0",
+    "cat": [
+      "particulier",
+      "interieur"
+    ],
+    "cover": "thumb/11.jpg",
+    "photos": [
+      "gal/11-01.jpg",
+      "gal/11-02.jpg",
+      "gal/11-03.jpg"
+    ],
+    "text": "programma: ontwerp bureautafel\nbouwheer: privé\nbouwjaar: 2022\nlocatie: Asse\n\nIn uitvoering",
+    "note": "Voorfoto en 3 galerijbeelden"
+  },
+  {
+    "code": "CD8",
+    "cat": [
+      "particulier",
+      "collectief"
+    ],
+    "cover": "thumb/12.jpg",
+    "photos": [
+      "gal/12-01.gif",
+      "gal/12-02.jpg"
+    ],
+    "text": "programma: bureau + appartement\nbouwheer: privé\nbouwjaar: 2020\nlocatie: Asse\n\nIn uitvoering",
+    "note": "Voorfoto en 2 galerijbeelden"
+  },
+  {
+    "code": "C441",
+    "cat": [
+      "commercieel"
+    ],
+    "cover": "thumb/13.jpg",
+    "photos": [
+      "gal/13-01.jpg",
+      "gal/13-02.jpg",
+      "gal/13-03.jpg",
+      "gal/13-04.jpg",
+      "gal/13-05.jpg",
+      "gal/13-06.jpg",
+      "gal/13-07.jpg"
+    ],
+    "text": "programma: Uitbreiding bedrijfsgebouw\nbouwheer: privé\nbouwjaar: 2020-2021\nlocatie: Asse\n\nProjectarchitect: Laurent Deno",
+    "note": "Voorfoto en 7 galerijbeelden"
+  },
+  {
+    "code": "VD28",
+    "cat": [
+      "collectief"
+    ],
+    "cover": "thumb/14.jpg",
+    "photos": [
+      "gal/14-01.jpg",
+      "gal/14-02.jpg",
+      "gal/14-03.jpg",
+      "gal/14-04.jpg"
+    ],
+    "text": "programma: Nieuwbouw appartementen\nbouwheer: privé\nbouwjaar: 2020\nlocatie: Wemmel\n\nProjectarchitect: Laurent Deno",
+    "note": "Voorfoto en 4 galerijbeelden"
+  },
+  {
+    "code": "DD149",
+    "cat": [
+      "particulier"
+    ],
+    "cover": "thumb/15.jpg",
+    "photos": [
+      "gal/15-01.jpg",
+      "gal/15-02.jpg",
+      "gal/15-03.jpg",
+      "gal/15-04.jpg",
+      "gal/15-05.jpg",
+      "gal/15-06.jpg",
+      "gal/15-07.jpg"
+    ],
+    "text": "programma: eengezinswoning\nbouwheer: privé\nlocatie: Liedekerke",
+    "note": "Voorfoto en 7 galerijbeelden"
+  },
+  {
+    "code": "DR17",
+    "cat": [
+      "particulier"
+    ],
+    "cover": "thumb/16.jpg",
+    "photos": [
+      "gal/16-01.jpg",
+      "gal/16-02.jpg",
+      "gal/16-03.jpg",
+      "gal/16-04.jpg",
+      "gal/16-05.jpg",
+      "gal/16-06.jpg",
+      "gal/16-07.jpg",
+      "gal/16-08.jpg",
+      "gal/16-09.jpg",
+      "gal/16-10.jpg",
+      "gal/16-11.jpg",
+      "gal/16-12.jpg",
+      "gal/16-13.jpg",
+      "gal/16-14.jpg",
+      "gal/16-15.jpg",
+      "gal/16-16.jpg",
+      "gal/16-17.jpg"
+    ],
+    "text": "programma: nieuwbouw woning + poolhouse\nbouwheer: privé\nbouwjaar: 2019\nlocatie: Asse\n\nIn uitvoering\nProjectarchitect: Laurent Deno",
+    "note": "Voorfoto en 17 galerijbeelden"
+  },
+  {
+    "code": "VEK43",
+    "cat": [
+      "particulier",
+      "interieur"
+    ],
+    "cover": "thumb/17.jpg",
+    "photos": [
+      "gal/17-01.jpg",
+      "gal/17-02.jpg",
+      "gal/17-03.jpg",
+      "gal/17-04.jpg",
+      "gal/17-05.jpg",
+      "gal/17-06.jpg"
+    ],
+    "text": "programma: inrichten keuken\nbouwheer: privé\nbouwjaar: 2019\nlocatie: Jette",
+    "note": "Voorfoto en 6 galerijbeelden"
+  },
+  {
+    "code": "VEB43",
+    "cat": [
+      "particulier",
+      "interieur"
+    ],
+    "cover": "thumb/18.jpg",
+    "photos": [
+      "gal/18-01.jpg",
+      "gal/18-02.jpg",
+      "gal/18-03.jpg",
+      "gal/18-04.jpg",
+      "gal/18-05.jpg",
+      "gal/18-06.jpg",
+      "gal/18-07.jpg",
+      "gal/18-08.jpg",
+      "gal/18-09.jpg"
+    ],
+    "text": "programma: inrichten badkamer\nbouwheer: privé\nbouwjaar: 2019\nlocatie: Jette",
+    "note": "Voorfoto en 9 galerijbeelden"
+  },
+  {
+    "code": "VM73",
+    "cat": [
+      "particulier"
+    ],
+    "cover": "thumb/19.jpg",
+    "photos": [
+      "gal/19-01.jpg",
+      "gal/19-02.jpg",
+      "gal/19-03.jpg",
+      "gal/19-04.jpg",
+      "gal/19-05.jpg",
+      "gal/19-06.jpg",
+      "gal/19-07.jpg",
+      "gal/19-08.jpg",
+      "gal/19-09.jpg",
+      "gal/19-10.jpg"
+    ],
+    "text": "programma: verbouwing eengezinswoning\nbouwheer: privé\nbouwjaar: 2018-2019\nlocatie: Asse",
+    "note": "Voorfoto en 10 galerijbeelden"
+  },
+  {
+    "code": "VL17",
+    "cat": [
+      "particulier"
+    ],
+    "cover": "thumb/20.jpg",
+    "photos": [
+      "gal/20-01.jpg",
+      "gal/20-02.jpg",
+      "gal/20-03.jpg",
+      "gal/20-04.jpg",
+      "gal/20-05.jpg"
+    ],
+    "text": "programma: eengezinswoning\nbouwheer: privé\nbouwjaar: 2019\nlocatie: Grimbergen",
+    "note": "Voorfoto en 5 galerijbeelden"
+  },
+  {
+    "code": "DC120",
+    "cat": [
+      "particulier"
+    ],
+    "cover": "thumb/21.jpg",
+    "photos": [
+      "gal/21-01.jpg",
+      "gal/21-02.jpg",
+      "gal/21-03.jpg"
+    ],
+    "text": "programma: eengezinswoning\nbouwheer: privé\nbouwjaar: 2019\nlocatie: Asse",
+    "note": "Voorfoto en 3 galerijbeelden"
+  },
+  {
+    "code": "G5",
+    "cat": [
+      "particulier"
+    ],
+    "cover": "thumb/22.jpg",
+    "photos": [
+      "gal/22-01.jpg",
+      "gal/22-02.jpg",
+      "gal/22-03.jpg",
+      "gal/22-04.jpg",
+      "gal/22-05.jpg",
+      "gal/22-06.jpg",
+      "gal/22-07.jpg",
+      "gal/22-08.jpg"
+    ],
+    "text": "programma: eengezinswoning\nbouwheer: privé\nbouwjaar: 2017-2018\nlocatie: Asse",
+    "note": "Voorfoto en 8 galerijbeelden"
+  },
+  {
+    "code": "A69",
+    "cat": [
+      "particulier"
+    ],
+    "cover": "thumb/23.jpg",
+    "photos": [
+      "gal/23-01.jpg",
+      "gal/23-02.jpg",
+      "gal/23-03.jpg",
+      "gal/23-04.jpg",
+      "gal/23-05.jpg",
+      "gal/23-06.jpg",
+      "gal/23-07.jpg",
+      "gal/23-08.jpg"
+    ],
+    "text": "programma: verbouwing eengezinswoning\nbouwheer: privé\nbouwjaar: 2019\nlocatie: Asse",
+    "note": "Voorfoto en 8 galerijbeelden"
+  },
+  {
+    "code": "VDB46",
+    "cat": [
+      "particulier",
+      "interieur"
+    ],
+    "cover": "thumb/24.jpg",
+    "photos": [
+      "gal/24-01.gif"
+    ],
+    "text": "programma: ontwerp bureautafel\nbouwheer: privé\nlocatie: Asse",
+    "note": "Voorfoto en 1 galerijbeelden"
+  },
+  {
+    "code": "N16",
+    "cat": [
+      "collectief"
+    ],
+    "cover": "thumb/25.jpg",
+    "photos": [
+      "gal/25-01.jpg",
+      "gal/25-02.jpg",
+      "gal/25-03.jpg"
+    ],
+    "text": "programma: appartementen\nbouwheer: privé\nbouwjaar: 2020\nlocatie: Asse",
+    "note": "Voorfoto en 3 galerijbeelden"
+  },
+  {
+    "code": "DH67",
+    "cat": [
+      "collectief"
+    ],
+    "cover": "thumb/26.jpg",
+    "photos": [
+      "gal/26-01.jpg",
+      "gal/26-02.jpg"
+    ],
+    "text": "programma: appartementen\nbouwheer: bouwbedrijf De Hauwere\nlocatie: Wemmel\n\nDit gebouw met 10 appartementen sluit qua profiel volledig aan met de naastliggende bebouwing. De voorgevel in donkere gevelsteen staat in fel contrast met de wit beklede uitkragingen. Op het gelijkvloers zijn de ondersteunende functies ondergebracht zoals parking en individuele bergingen. Via de lift of trap kan men op de 1ste of 2de verdieping de appartementen betreden. De appartementen op de 2de verdieping zijn duplex-appartementen met de slaapvertrekken op de 3de verdieping. Alle leefruimten zijn zuidgericht naar het binnengebied. De tuin is gemeenschappelijk en werd opgedeeld d.m.v. hagen zodat verschillende gezinnen hier gebruik van kunnen maken.",
+    "note": "Voorfoto en 2 galerijbeelden"
+  },
+  {
+    "code": "GP128",
+    "cat": [
+      "particulier"
+    ],
+    "cover": "thumb/27.jpg",
+    "photos": [
+      "gal/27-01.jpg",
+      "gal/27-02.jpg",
+      "gal/27-03.jpg",
+      "gal/27-04.jpg",
+      "gal/27-05.jpg",
+      "gal/27-06.jpg"
+    ],
+    "text": "programma: poolhouse\nbouwheer: privé\nbouwjaar: 2018\nlocatie: Opwijk",
+    "note": "Voorfoto en 6 galerijbeelden"
+  },
+  {
+    "code": "A166",
+    "cat": [
+      "commercieel"
+    ],
+    "cover": "thumb/28.jpg",
+    "photos": [
+      "gal/28-01.jpg",
+      "gal/28-02.jpg",
+      "gal/28-03.jpg",
+      "gal/28-04.jpg"
+    ],
+    "text": "programma: kantoor\nbouwheer: Acco Partners\nbouwjaar: 2017\nlocatie: Wolvertem\n\nAcco Partners bvba is een boekhoudkundig bedrijf in expansie en kampte met plaatsgebrek. Er werd een locatie gevonden voor een nieuw kantoorgebouw tussen een woning en een grootschalig bedrijf. Er diende een evenwicht gevonden te worden tussen het grote schaalverschil. Bij het binnenkomen leidt de trap naar de ontvangstbalie op het gelijkvloers met aansluitend een landschapsbureau. Hier bevindt zich ook een eetruimte en vergaderzaal. Op de verdieping, iets rustiger, is ook een landschapsbureau en enkele individuele kantoren.",
+    "note": "Voorfoto en 4 galerijbeelden"
+  },
+  {
+    "code": "T305",
+    "cat": [
+      "commercieel"
+    ],
+    "cover": "thumb/29.jpg",
+    "photos": [
+      "gal/29-01.jpg",
+      "gal/29-02.jpg",
+      "gal/29-03.jpg",
+      "gal/29-04.jpg",
+      "gal/29-05.jpg",
+      "gal/29-06.jpg",
+      "gal/29-07.jpg",
+      "gal/29-08.jpg",
+      "gal/29-09.jpg",
+      "gal/29-10.jpg"
+    ],
+    "text": "programma: nieuwbouw toonzaal, werkplaats en burelen\nbouwheer: Thielemans & Co\nbouwjaar: 2017\nlocatie: Merchtem\n\nDe uitbreiding voor dit bedrijf in raam- en aluminiumconstructies diende een flexibel bedrijfsgebouw te worden, met een hoge graad aan transparantie, zowel tussen buiten en toonzaal, tussen toonzaal en burelen als tussen toonzaal en de werkplaats. Tegelijk moest het ontwerp aansluiting vinden bij het bestaande gebouw. Het gebouw werd opgetrokken in prefab beton en omgeven door glasgevels. Hierdoor werd de afwerking tot een minimum herleid. De ruwbouw is als het ware meteen de afwerking.\nDe toonzaal werd voorzien van zonwerende beglazing welke een maximale lichttransmissie combineert met minimale zonnewarmte. Hier werd ook een structurele zonwering voorzien. Deze is uitgevoerd in lamellen met verschillende breedtes en willekeurig geplaatst, waardoor binnen in de toonzaal een dynamisch (schaduw)lijnenspel ontstaat. Als basis van de verticale lamellen werd speciaal voor dit project een nieuw profiel ontwikkeld. Om tot verschillende breedtes te komen werd op dit nieuw ontwikkelde profiel standaardprofielen gemonteerd. De gespreksruimtes (verkoopsburelen) op het gelijkvloers werden voorzien van donker zonwerend glas en garandeert zo de privacy van de gebruikers.\nDe gevel werd zo het visitekaartje van het bedrijf. Het is een mooi evenwichtsspel tussen transparantie en privacy, tussen vlakken en lijnen en tussen glad en ruw.",
+    "note": "Voorfoto en 10 galerijbeelden"
+  },
+  {
+    "code": "DW92",
+    "cat": [
+      "particulier"
+    ],
+    "cover": "thumb/30.jpg",
+    "photos": [
+      "gal/30-01.jpg",
+      "gal/30-02.jpg",
+      "gal/30-03.jpg",
+      "gal/30-04.jpg",
+      "gal/30-05.jpg",
+      "gal/30-06.jpg",
+      "gal/30-07.jpg",
+      "gal/30-08.jpg",
+      "gal/30-09.jpg",
+      "gal/30-10.jpg",
+      "gal/30-11.jpg"
+    ],
+    "text": "programma: nieuwbouw woning\nbouwheer: privé\nbouwjaar: 2016 - 2017\nlocatie: Merchtem\n\nDeze halfopen woning is opgetrokken met grijze gevelsteen gecombineerd met witte gevelbepleistering. De bezoeker moet de woning betreden langs de zijgevel. De vide boven de inkomzone naar de nachthal maakt de inkom zeer ruimtelijk. Door de berging en het bureau aan de voorzijde in te planten liggen de leefruimten achteraan, zonder enige inkijk, naar de tuin toe. Een kastenwand met ingebouwde haard en tv-meubel schermt de keuken af en verbindt tegelijk de leefzones met elkaar. Deze BEN-woning heeft een E-peil van E26.",
+    "note": "Voorfoto en 11 galerijbeelden"
+  },
+  {
+    "code": "L26",
+    "cat": [
+      "particulier"
+    ],
+    "cover": "thumb/31.jpg",
+    "photos": [
+      "gal/31-01.jpg",
+      "gal/31-02.jpg",
+      "gal/31-03.jpg",
+      "gal/31-04.jpg"
+    ],
+    "text": "programma: verbouwing woning\nbouwheer: privé\nbouwjaar: 2016\nlocatie: Asse",
+    "note": "Voorfoto en 4 galerijbeelden"
+  },
+  {
+    "code": "B3",
+    "cat": [
+      "particulier"
+    ],
+    "cover": "thumb/32.jpg",
+    "photos": [
+      "gal/32-01.jpg",
+      "gal/32-02.jpg",
+      "gal/32-03.jpg",
+      "gal/32-04.jpg",
+      "gal/32-05.jpg",
+      "gal/32-06.jpg",
+      "gal/32-07.jpg",
+      "gal/32-08.jpg"
+    ],
+    "text": "programma: nieuwbouw woning\nbouwheer: privé\nbouwjaar: 2016\nlocatie: Mollem\n\nDe aparte vorm van het gebouw is het gevolg van de grillige vorm van het perceel. De inkom ligt verscholen in de helling van het terrein, waarna de bezoeker via de trap naar de leefruimtes wordt geleid. Centraal in de woning bevindt zich een ‘blok’ met ondersteunende functies als trap, berging, WC, badkamer, … , waarrond de leef- en slaapruimten zijn georganiseerd. Door het ‘blok’ worden functies onderscheiden in de open leefruimte.",
+    "note": "Voorfoto en 8 galerijbeelden"
+  },
+  {
+    "code": "DR7",
+    "cat": [
+      "particulier"
+    ],
+    "cover": "thumb/33.jpg",
+    "photos": [
+      "gal/33-01.jpg",
+      "gal/33-02.jpg",
+      "gal/33-03.jpg",
+      "gal/33-04.jpg",
+      "gal/33-05.jpg",
+      "gal/33-06.jpg"
+    ],
+    "text": "programma: verbouwing woning\nbouwheer: privé\nbouwjaar: 2014 - 2015\nlocatie: Asse\n\nIn eerste fase werd de woning volledig gerenoveerd en aangepast naar de huidige normen. In 2de fase werd de bestaande achterbouw met veranda vervangen door een nieuwe, ruimere uitbreiding over 2 verdiepingen in houtskelet en bekleed met houten latten.",
+    "note": "Voorfoto en 6 galerijbeelden"
+  },
+  {
+    "code": "VDD2",
+    "cat": [
+      "particulier"
+    ],
+    "cover": "thumb/34.jpg",
+    "photos": [
+      "gal/34-01.jpg",
+      "gal/34-02.jpg",
+      "gal/34-03.jpg",
+      "gal/34-04.jpg",
+      "gal/34-05.jpg"
+    ],
+    "text": "programma: poolhouse\nbouwheer: privé\nbouwjaar: 2013-2014\nlocatie: Asse\n\nDit poolhouse en zwembad staan op/in een zwevend betonnen plateau, ingeplant met uitzicht over het achterliggende glooiend landschap en zodanig dat het uitzicht vanuit de woning niet verhinderd wordt. In het poolhouse is een buitenkeuken ontworpen met plaats voor een grote eettafel. Deze ruimte is beglaasd met schuiframen die volledig opengezet kunnen worden. Achteraan het poolhouse zijn een WC en douche voorzien.",
+    "note": "Voorfoto en 5 galerijbeelden"
+  },
+  {
+    "code": "L8C",
+    "cat": [
+      "particulier"
+    ],
+    "cover": "thumb/35.jpg",
+    "photos": [
+      "gal/35-01.jpg",
+      "gal/35-02.jpg",
+      "gal/35-03.jpg",
+      "gal/35-04.jpg"
+    ],
+    "text": "programma: nieuwbouw woning\nbouwheer: privé\nbouwjaar: 2013-2014\nlocatie: Buizingen",
+    "note": "Voorfoto en 4 galerijbeelden"
+  },
+  {
+    "code": "VS83/2",
+    "cat": [
+      "particulier",
+      "interieur"
+    ],
+    "cover": "thumb/36.jpg",
+    "photos": [
+      "gal/36-01.jpg",
+      "gal/36-02.jpg",
+      "gal/36-03.jpg",
+      "gal/36-04.jpg",
+      "gal/36-05.jpg"
+    ],
+    "text": "programma: uitbreiding woning (VS83/1)\nbouwheer: privé\nbouwjaar: 2013-2014\nlocatie: Denderleeuw",
+    "note": "Voorfoto en 5 galerijbeelden"
+  },
+  {
+    "code": "B119",
+    "cat": [
+      "collectief"
+    ],
+    "cover": "thumb/37.jpg",
+    "photos": [
+      "gal/37-01.jpg",
+      "gal/37-02.jpg",
+      "gal/37-03.jpg"
+    ],
+    "text": "programma: appartementen\nbouwheer: privé\nbouwjaar: 2013\nlocatie: Strombeek",
+    "note": "Voorfoto en 3 galerijbeelden"
+  },
+  {
+    "code": "CD7",
+    "cat": [
+      "particulier"
+    ],
+    "cover": "thumb/38.jpg",
+    "photos": [
+      "gal/38-01.jpg",
+      "gal/38-02.jpg",
+      "gal/38-03.jpg",
+      "gal/38-04.jpg",
+      "gal/38-05.jpg"
+    ],
+    "text": "programma: verbouwing woning\nbouwheer: privé\nbouwjaar: 2012-2013\nlocatie: Opstal",
+    "note": "Voorfoto en 5 galerijbeelden"
+  },
+  {
+    "code": "DB12",
+    "cat": [
+      "commercieel",
+      "interieur"
+    ],
+    "cover": "thumb/39.jpg",
+    "photos": [
+      "gal/39-01.jpg",
+      "gal/39-02.jpg"
+    ],
+    "text": "programma: atelier voor een kunstenaar\nbouwheer: privé\nbouwjaar: 2012\nlocatie: Asse\n\nEen polyvalente open ruimte met veel lichtinval dat vooral dienst doet als schilderatelier, was het programma voor deze opdracht. Naast de bestaande woning was er nog voldoende plaats in de tuin om een nieuw vrijstaand gebouw op te trekken. Deze staalbouw werd omgeven met prefabpanelen in cellenbeton en afgewerkt met extra isolatie en crepi. Binnenin is er praktisch geen indeling van verschillende ruimtes. Aan de bovenzijde tegen het dak zijn ramen geplaatst over de hele gevelomtrek van het gebouw. Het dak lijkt van buitenaf los te staan van de muren en zorgt binnenin voor veel licht zonder dat er teveel rechtstreekse zon binnen valt.",
+    "note": "Voorfoto en 2 galerijbeelden"
+  },
+  {
+    "code": "M143b",
+    "cat": [
+      "particulier"
+    ],
+    "cover": "thumb/40.jpg",
+    "photos": [
+      "gal/40-01.jpg",
+      "gal/40-02.jpg",
+      "gal/40-03.jpg",
+      "gal/40-04.jpg",
+      "gal/40-05.jpg",
+      "gal/40-06.jpg"
+    ],
+    "text": "programma: nieuwbouw woning\nbouwheer: privé\nbouwjaar: 2010-2011\nlocatie: Erembodegem\n\ni.s.m. arch. Sven Van Loon\nBij deze zeer open constructie waarin wonen centraal staat, zijn de leefruimtes op het niveau van het maaiveld voorzien. De slaapkamers zijn ondergronds voorzien maar staan met een open verzonken ruimte in verbinding zodat er voldoende natuurlijk licht binnenvalt. De bouwmethode is een combinatie van traditionele metselwerk met staalbouw. Hierdoor werden grote overspanningen mogelijk en werd de zichtbare draagstructuur licht gehouden. Gezien het open karakter van het volume werd er voldoende aandacht besteed aan de isolatiewaarde en de zonwerende factor van het glas.",
+    "note": "Voorfoto en 6 galerijbeelden"
+  },
+  {
+    "code": "GB128",
+    "cat": [
+      "particulier",
+      "interieur"
+    ],
+    "cover": "thumb/41.jpg",
+    "photos": [
+      "gal/41-01.jpg",
+      "gal/41-02.jpg",
+      "gal/41-03.jpg",
+      "gal/41-04.jpg"
+    ],
+    "text": "programma: ontwerp mobiel bureau + tv-meubel\nbouwheer: privé\nbouwjaar: 2012\nlocatie: Opwijk",
+    "note": "Voorfoto en 4 galerijbeelden"
+  },
+  {
+    "code": "M10",
+    "cat": [
+      "publiek"
+    ],
+    "cover": "thumb/42.jpg",
+    "photos": [
+      "gal/42-01.jpg",
+      "gal/42-02.jpg",
+      "gal/42-03.jpg",
+      "gal/42-04.jpg",
+      "gal/42-05.jpg"
+    ],
+    "text": "programma: sportcomplex\nbouwheer: Gemeentebestuur Merchtem\nbouwjaar: 2010-2011\nlocatie: Merchtem\n\ni.s.m. arch. Mark De Baerdemaeker\nDeze sportinfrastructuur voor de gemeente Merchtem werd opgetrokken in prefabbeton gecombineerd met staalbouw en ingevuld met betonblokken. Dit biedt voordelen op verschillende vlakken: een modulair systeem dat relatief gemakkelijk kan aangepast worden, stootvast, thermisch inert, economisch, … . De ruwbouw is ook meteen de afwerking.\nHet gebouw biedt zowel uitzicht over de oefenterreinen als over het hoofdterrein, daarom is de toog centraal in de ruimte geplaatst. De publieke ruimte werd bewust gescheiden van de kleedkamers om het gebouw net en overzichtelijk te houden. Ze hebben ook elk een aparte inkom. De technische ruimte is aan het einde van het gebouw ingeplant zodat een eventuele uitbreiding gemakkelijk op de bestaande installaties kan worden aangesloten. De gevelsteen is in vakken opgedeeld, het verder doortrekken van de modulaire achterliggende structuur.",
+    "note": "Voorfoto en 5 galerijbeelden"
+  },
+  {
+    "code": "G29",
+    "cat": [
+      "particulier"
+    ],
+    "cover": "thumb/43.jpg",
+    "photos": [
+      "gal/43-01.jpg",
+      "gal/43-02.jpg",
+      "gal/43-03.jpg",
+      "gal/43-04.jpg",
+      "gal/43-05.jpg",
+      "gal/43-06.jpg",
+      "gal/43-07.jpg",
+      "gal/43-08.jpg",
+      "gal/43-09.jpg",
+      "gal/43-10.jpg",
+      "gal/43-11.jpg",
+      "gal/43-12.jpg",
+      "gal/43-13.jpg"
+    ],
+    "text": "programma: nieuwbouw woning\nbouwheer: privé\nbouwjaar: 2010-2011\nlocatie: Asse\n\nI.s.m. arch. Sven Van Loon\nHet perceel waar deze nieuwe woning is opgetrokken had een sterk talud en gezien de woning op het rechts aanpalende perceel een inrit naar een ondergrondse garage had, was het aangewezen deze te volgen. Dit ontwerp moest naast de woning ook een praktijkruimte bevatten. Deze is ondergebracht in de kelderverdieping. Ondanks dat de praktijk onder het maaiveld gelegen is, komt er daglicht binnen via een glazen vloer in de nis voor de inkomdeur en via een schuifraam voorzien in de achtergevel. De nis in de voorgevel is afgewerkt in witte crepi en loopt door tot het dak. De leefruimtes op het gelijkvloers liggen iets hoger t.o.v. de straat en sluiten aan op het terras met daarachter de tuin. Aan beide zijden van het terras is een scheidingswand geplaatst om inkijk achteraan te beperken. Deze wanden zijn in hout afgewerkt. Het hoofdvolume is afgewerkt in vlakke grijze betonpannen. De strakke rechte vormen zijn versterkt door alle onderbrekingen (dakafvoeren, dakgoot,…) weg te werken.",
+    "note": "Voorfoto en 13 galerijbeelden"
+  },
+  {
+    "code": "VS83/1",
+    "cat": [
+      "particulier"
+    ],
+    "cover": "thumb/44.jpg",
+    "photos": [
+      "gal/44-01.jpg",
+      "gal/44-02.jpg",
+      "gal/44-03.jpg",
+      "gal/44-04.jpg",
+      "gal/44-05.jpg",
+      "gal/44-06.jpg",
+      "gal/44-07.jpg",
+      "gal/44-08.jpg"
+    ],
+    "text": "programma: verbouwing woning\nbouwheer: privé\nbouwjaar: 2009-2010\nlocatie: Denderleeuw",
+    "note": "Voorfoto en 8 galerijbeelden"
+  },
+  {
+    "code": "VD46",
+    "cat": [
+      "particulier"
+    ],
+    "cover": "thumb/45.jpg",
+    "photos": [
+      "gal/45-01.jpg",
+      "gal/45-02.jpg",
+      "gal/45-03.jpg",
+      "gal/45-04.jpg",
+      "gal/45-05.jpg",
+      "gal/45-06.jpg"
+    ],
+    "text": "programma: nieuwbouw woning\nbouwheer: privé\nbouwjaar: 2007-2008\nlocatie: Asse\n\nHet uitgebreide programma diende vertaald te worden in een woning met een sobere uitstraling. De gesloten voorgevel, welke zuidgericht is, is hiervan een gevolg. De oriëntatie heeft er ook voor gezorgd dat een doordachte indeling van ruimtes nodig was. Om overal voldoende lichtinval te hebben, werd geopteerd om een terras middenin de woning te plaatsen. Het lagere volume vooraan aan de straat zorgt voor de nodige privacy maar belet niet om de zon diep in de leefruimte toe te laten. Door de aanliggende gevels rond het terras te voorzien van glas, krijgt men als het ware een patiowoning waar er tussen de verschillende functies visueel contact mogelijk is.",
+    "note": "Voorfoto en 6 galerijbeelden"
+  },
+  {
+    "code": "G128",
+    "cat": [
+      "particulier",
+      "interieur"
+    ],
+    "cover": "thumb/46.jpg",
+    "photos": [
+      "gal/46-01.jpg",
+      "gal/46-02.jpg",
+      "gal/46-03.jpg",
+      "gal/46-04.jpg",
+      "gal/46-05.jpg",
+      "gal/46-06.jpg",
+      "gal/46-07.jpg",
+      "gal/46-08.jpg",
+      "gal/46-09.jpg",
+      "gal/46-10.jpg",
+      "gal/46-11.jpg"
+    ],
+    "text": "programma: nieuwbouw woning + poolhouse\nbouwheer: privé\nbouwjaar: 2007 & 2018 (poolhouse)\nlocatie: Opwijk\n\nDit ontwerp is het resultaat van een intensief overleg tussen bouwheer en architect. Doel was een lage energiewoning te ontwerpen met de nodige aandacht voor oriëntatie, lichtinval en privacy ten opzichte van de straat en de aanpalende percelen.\nGezien de woning een zuid-oost-georiënteerde voorgevel heeft en men een maximum aan lichtinval wenste zonder in te boeten aan privacy, is er met het principe van een dubbele gevel gewerkt. Een losstaande muur schermt de inkomdeur en de raampartijen op het gelijkvloers af maar laat toch het licht tot diep in de woning binnendringen. De zijgevels zijn om diezelfde redenen van privacy vrij gesloten gehouden. De achtergevel daarentegen is heel open. Deze transparantie brengt met zich mee dat er een sterke relatie is met de tuin.\nDe verschillende woonfuncties op het gelijkvloers lopen in elkaar door waardoor er een grote open ruimte-ervaring heerst. Dit wordt versterkt door de vide in de leefruimte die verbinding heeft met de nachthal op de verdieping. Enkel de keuken wordt afgeschermd door de berging.\nDe gevel is opgetrokken in gelijmde gevelsteen, waardoor een meer homogene kleur bekomen wordt. De cederhouten latten van de luifel en garagepoort geeft het geheel een warm accent binnen de evenwichtige, zuivere vormgeving.\nHet poolhouse kreeg een gelijkaardige architectuur. Vooraan is een ligruimte met sauna en stoombad voorzien. Voor de sauna zijn brede lamellen geplaatst om de privacy te kunnen waarborgen. De natuurstenen wand lijkt door het poolhouse te steken en vormt de scheiding tussen poolhouse en tuinberging aan de achterzijde.",
+    "note": "Voorfoto en 11 galerijbeelden"
+  },
+  {
+    "code": "B23",
+    "cat": [
+      "collectief"
+    ],
+    "cover": "thumb/47.jpg",
+    "photos": [
+      "gal/47-01.jpg",
+      "gal/47-02.jpg",
+      "gal/47-03.jpg"
+    ],
+    "text": "programma: winkelruimte + appartementen\nbouwheer: bouwbedrijf De Hauwere\nbouwjaar: 2007\nlocatie: Wolvertem\n\nOp een hoekperceel in het centrum van Wolvertem met een oppervlakte van 10 are is een kledingzaak met 9 appartementen opgetrokken. Het perceel is ten volle benut met een open commerciële ruimte op het straatniveau van meer dan 500m². Op de eerste verdieping zijn 4 woongelegenheden gecreëerd van 77m² tot 98m², de overige vijf appartementen zijn op de tweede verdieping ondergebracht waarvan 3 duplexappartementen. Ondergronds is er een parkeerruimte voorzien .\nHet hoofdvolume heeft een gevelafwerking in rode gevelsteen. Als contrast met de gevelsteen en om de aandacht te trekken van de voorbijganger is een zeer hoge etalage ontworpen met grote glaspartijen. De met architectonisch beton afgewerkte etalage is de eyecatcher van dit ontwerp. De uitspringende terrassen zijn in hetzelfde materiaal afgewerkt om het geheel sober te houden.",
+    "note": "Voorfoto en 3 galerijbeelden"
+  },
+  {
+    "code": "VL58",
+    "cat": [
+      "particulier"
+    ],
+    "cover": "thumb/48.jpg",
+    "photos": [
+      "gal/48-01.jpg",
+      "gal/48-02.jpg",
+      "gal/48-03.jpg",
+      "gal/48-04.jpg",
+      "gal/48-05.jpg",
+      "gal/48-06.jpg"
+    ],
+    "text": "programma: verbouwing hoeve\nbouwheer: privé\nbouwjaar: 2006-2007\nlocatie: Brussegem\n\nEen alleenstaande woning omgeven door velden en andere vrijstaande woningen bevatte een bijhorende schuur die aan verbouwing toe was. De achterliggende woning was reeds onderhanden genomen. Gezien de slechte toestand van de bestaande schuur werd er gekozen om deze af te breken en een gelijkaardig volume opnieuw op te trekken. Het nieuwe en bestaande gedeelte zijn via een uitbreiding verbonden met elkaar. Deze beglaasde verbinding vormt het scharnierpunt tussen de twee volumes en geeft toegang tot de woning. De garage is vooraan aan de straat gesitueerd met daarachter bureauruimte. Onder het dak van het nieuwe gedeelte is een logeerruimte voorzien.",
+    "note": "Voorfoto en 6 galerijbeelden"
+  },
+  {
+    "code": "Y17",
+    "cat": [
+      "commercieel"
+    ],
+    "cover": "thumb/49.jpg",
+    "photos": [
+      "gal/49-01.jpg",
+      "gal/49-02.jpg",
+      "gal/49-03.jpg",
+      "gal/49-04.jpg",
+      "gal/49-05.jpg"
+    ],
+    "text": "programma: winkelruimte\nbouwheer: privé\nbouwjaar: 2002\nlocatie: Asse\n\nEen bouwvallige woonst met café en winkel langs de hoofdstraat van Asse maakte plaats voor een grote kledingzaak. De winkel beslaat bijna de totale oppervlakte van het perceel, goed voor zo’n 280 vierkante meter. Een binnentuin zorgt voor een mooie lichtinval en voegt een extra rustgevende dimensie toe aan de volledige binnenruimte. Het 2 verdiepingen hoog geplaatste glazen uitstalraam functioneert als blikvanger en heeft een grote aantrekkingskracht op de voorbijganger. Dit hoge volume kan, indien nodig, voorzien worden van een tussenvloer. De gemeenschappelijke muren lopen als een imposant en strak scherm naar omhoog om helemaal bovenaan het zwevend dakje in polycarbonaatplaten te ontmoeten. Dit lichte dakvlak neemt de daklijn van het oorspronkelijke dakvolume over en zorgt ervoor dat voldaan wordt aan de stedenbouwkundige voorschriften. De architectuur is zuiver en bewust basic gehouden om juist de invulling maximaal tot zijn recht te laten komen.",
+    "note": "Voorfoto en 5 galerijbeelden"
+  },
+  {
+    "code": "H128",
+    "cat": [
+      "particulier",
+      "interieur"
+    ],
+    "cover": "thumb/50.jpg",
+    "photos": [
+      "gal/50-01.jpg",
+      "gal/50-02.jpg",
+      "gal/50-03.jpg",
+      "gal/50-04.jpg",
+      "gal/50-05.jpg",
+      "gal/50-06.jpg",
+      "gal/50-07.jpg",
+      "gal/50-08.jpg",
+      "gal/50-09.jpg",
+      "gal/50-10.jpg",
+      "gal/50-11.jpg",
+      "gal/50-12.jpg"
+    ],
+    "text": "programma: verbouwing / uitbreiding woning\nbouwheer: privé\nbouwjaar: 2001-2002\nlocatie: Asse\n\nDeze verbouwing is het resultaat van een zeer intensief overlegproces met de bouwheer. Als filosoof-krijgskunstenaar had deze nood aan een multifunctionele ruimte, ontdaan van alle overbodige elementen en in nauwe relatie met de natuur. Het bestaande vrijwel gesloten volume, met rechthoekig grondplan en zadeldak, werd door drie betonnen vloerplaten opengebroken. De uitbreiding welke zuidelijk gericht is, werd volledig opengewerkt zodat een intiem verband met de omgevende natuur gecreëerd werd. Licht, schaduw, vorm en materiaal smelten samen tot een innerlijke meditatieve ruimte. Plafonds, wanden en meubilair werden modulair ontworpen vanuit eenzelfde lengtemaat. Niets is aan het toeval overgelaten : van ruwbouw tot meubilair werd alles tot in de kleinste details ontworpen. De architectuur is zuiver, uitgepuurd tot op het bot, totdat de essentie overblijft.\nFoto’s door www.sergebrison.com",
+    "note": "Voorfoto en 12 galerijbeelden"
+  },
+  {
+    "code": "CD110",
+    "cat": [
+      "particulier"
+    ],
+    "cover": "thumb/51.jpg",
+    "photos": [
+      "gal/51-01.jpg",
+      "gal/51-02.jpg",
+      "gal/51-03.jpg",
+      "gal/51-04.jpg",
+      "gal/51-05.jpg",
+      "gal/51-06.jpg"
+    ],
+    "text": "programma: nieuwbouw woning\nbouwheer: privé\nbouwjaar: 2001-2002\nlocatie: Asse\n\nDoel was een ruimte te creëren in al haar eenvoud waarin je jezelf kan ontplooien en terugtrekken, verbonden in open harmonie met de natuurlijke omgeving.\nDe transparantie van de buitenwanden brengt het binnen buiten en het buiten binnen.\nEen minimale vrijstaande draagstructuur die de interne woonfuncties zowel scheidt als verbindt, garandeert een maximaal opengewerkte binnenruimte waarin wanden flexibel kunnen worden opgesteld en zich instant kunnen aanpassen aan de behoeften van elk moment.\nDe speelse en zuivere opdeling van de voor- achter- en zijgevelpartijen, heffen reeds een tip van de sluier op van de al even beheerste binnenindeling.",
+    "note": "Voorfoto en 6 galerijbeelden"
+  }
+]
