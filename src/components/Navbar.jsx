@@ -1,10 +1,11 @@
 import { NAV } from '../content'
+import { mediaSrc } from '../lib/media'
 
-export default function Navbar({ page, onNavigate }) {
+export default function Navbar({ page, onNavigate, logo }) {
   return (
     <header className="nav">
       <button className="logo-btn" onClick={() => onNavigate('projecten')} aria-label="MCd architectuur, naar projecten">
-        <img src="/logo.jpg" alt="MCd" />
+        <img src={mediaSrc(logo || '/logo.jpg')} alt="MCd" />
       </button>
       <nav>
         {NAV.map((item) => (

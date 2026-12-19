@@ -15,8 +15,8 @@ export function readRoute() {
   }
 
   const page = path === '/' ? 'projecten' : path.slice(1)
-  if (page === 'bureau' || page === 'team' || page === 'vacature' || page === 'contact') {
-    return { page, filter }
+  if (page === 'bureau' || page === 'team' || page === 'vacature' || page === 'contact' || page === 'beheer' || page === 'login') {
+    return { page: page === 'login' ? 'beheer' : page, filter }
   }
 
   return { page: 'projecten', filter }

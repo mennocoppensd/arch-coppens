@@ -1,4 +1,5 @@
 import { useEffect, useState } from 'react'
+import { mediaSrc } from '../lib/media'
 import { parseProjectText } from '../lib/projectText'
 
 export default function ProjectDialog({ project, onClose }) {
@@ -27,7 +28,7 @@ export default function ProjectDialog({ project, onClose }) {
     setIndex((current) => (current + delta + photos.length) % photos.length)
   }
 
-  const src = failed ? `/${project.cover}` : `/${photos[index]}`
+  const src = failed ? mediaSrc(project.cover) : mediaSrc(photos[index])
 
   return (
     <div className="overlay" onClick={onClose}>

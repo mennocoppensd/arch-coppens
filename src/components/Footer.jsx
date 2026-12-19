@@ -1,15 +1,16 @@
-export default function Footer({ onNavigate }) {
+export default function Footer({ footer, onNavigate }) {
   return (
     <footer className="site-footer">
       <div>
-        <strong>MCd architectuur</strong>
-        <span>Hofveld 8a, 1730 Asse</span>
+        <strong>{footer.name}</strong>
+        <span>{footer.address}</span>
       </div>
       <div>
-        <a href="tel:+3224531688">02 453 16 88</a>
-        <a href="mailto:arch.coppens@telenet.be">arch.coppens@telenet.be</a>
+        <a href={footer.phoneHref}>{footer.phone}</a>
+        <a href={`mailto:${footer.email}`}>{footer.email}</a>
       </div>
       <button onClick={() => onNavigate('contact')}>contact</button>
+      <button onClick={() => onNavigate('beheer')}>beheer</button>
     </footer>
   )
 }

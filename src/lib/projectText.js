@@ -30,3 +30,30 @@ export function parseProjectText(text) {
 
   return { facts, body: body.join('\n').trim() }
 }
+
+export function fieldsFromProject(project) {
+  const parsed = parseProjectText(project.text)
+  const value = (key) => parsed.facts.find((fact) => fact.key === key)?.value || ''
+  return {
+    programma: project.programma ?? value('programma'),
+    bouwheer: project.bouwheer ?? value('bouwheer'),
+    bouwjaar: project.bouwjaar ?? value('bouwjaar'),
+    locatie: project.locatie ?? value('locatie'),
+    description: project.description ?? parsed.body,
+  }
+}
+
+export function composeProjectText(fields) {
+  const lines = []
+  if (fields.programma) lines.push(`programma: ${fields.programma}`)
+  if (fields.bouwheer) lines.push(`bouwheer: ${fields.bouwheer}`)
+  if (fields.bouwjaar) lines.push(`bouwjaar: ${fields.bouwjaar}`)
+  if (fields.locatie) lines.push(`locatie: ${fields.locatie}`)
+  const description = (fields.description || '').trim()
+  if (description) {
+    if (lines.length) lines.push('')
+    lines.push(description)
+  }
+  return lines.join('\n')
+}
+

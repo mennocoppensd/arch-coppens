@@ -5,3 +5,6 @@ dist
 .vercel
 .DS_Store
 *.log
+.env*
+.data
+.data-admin-pass.txt

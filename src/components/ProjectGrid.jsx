@@ -1,4 +1,5 @@
 import { FILTERS } from '../content'
+import { mediaSrc } from '../lib/media'
 
 export default function ProjectGrid({ projects, filter, onFilter, onOpen }) {
   const visible = projects.filter((project) => filter === 'alles' || project.cat.includes(filter))
@@ -26,7 +27,7 @@ export default function ProjectGrid({ projects, filter, onFilter, onOpen }) {
       <div className="grid">
         {visible.map((project) => (
           <button key={project.code} className="card" onClick={() => onOpen(project)}>
-            <img src={`/${project.cover}`} alt="" />
+            <img src={mediaSrc(project.cover)} alt="" />
             <span>{project.code}</span>
           </button>
         ))}
