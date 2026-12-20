@@ -32,9 +32,6 @@ export default function ProjectGrid({ projects, filter, sort, onFilter, onSort, 
             ))}
           </select>
         </label>
-        <small>
-          {visible.length} / {projects.length}
-        </small>
       </div>
       <div className="grid">
         {visible.map((project) => (
