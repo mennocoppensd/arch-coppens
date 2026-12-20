@@ -3,6 +3,7 @@ import Navbar from './components/Navbar'
 import Footer from './components/Footer'
 import ProjectGrid from './components/ProjectGrid'
 import ProjectDialog from './components/ProjectDialog'
+import LandingHero from './components/LandingHero'
 import InfoPage from './pages/InfoPage'
 import Admin from './pages/Admin'
 import { applyTheme, defaultSite } from './lib/defaults'
@@ -40,6 +41,7 @@ export default function App() {
 
   useEffect(() => {
     const titles = {
+      home: 'MCd architectuur',
       projecten: 'Projecten',
       bureau: site.pages.bureau?.title || 'Bureau',
       team: site.pages.team?.title || 'Team',
@@ -48,46 +50,76 @@ export default function App() {
       beheer: 'Beheer',
     }
     const label = project ? project.code : titles[route.page] || 'Projecten'
-    document.title = `MCd architectuur — ${label}`
-    window.scrollTo(0, 0)
+    document.title = route.page === 'home' && !project ? 'MCd architectuur' : `MCd architectuur — ${label}`
+    if (route.page !== 'project') window.scrollTo(0, 0)
   }, [route.page, route.code, project, site.pages])
 
   function go(next, replace = false) {
-    const url = hrefFor(next.page, next.filter ?? route.filter, next.code)
+    const url = hrefFor(
+      next.page,
+      next.filter ?? route.filter,
+      next.code,
+      next.sort ?? route.sort,
+      next.from ?? route.from,
+    )
     if (replace) window.history.replaceState({}, '', url)
     else window.history.pushState({}, '', url)
     setRoute(readRoute())
   }
 
   function onNavigate(page) {
-    go({ page, filter: page === 'projecten' ? route.filter : 'alles' })
+    go({
+      page,
+      filter: page === 'projecten' || page === 'home' ? route.filter : 'alles',
+      sort: page === 'projecten' || page === 'home' ? route.sort : 'alfabetisch',
+      from: page === 'home' ? 'home' : 'projecten',
+    })
   }
 
   function onFilter(filter) {
-    if (filter === route.filter && route.page === 'projecten') return
-    go({ page: 'projecten', filter })
+    if (filter === route.filter && (route.page === 'projecten' || route.page === 'home')) return
+    go({ page: route.page === 'home' ? 'home' : 'projecten', filter, sort: route.sort, from: route.page === 'home' ? 'home' : 'projecten' })
+  }
+
+  function onSort(sort) {
+    if (sort === route.sort && (route.page === 'projecten' || route.page === 'home')) return
+    go({ page: route.page === 'home' ? 'home' : 'projecten', filter: route.filter, sort, from: route.page === 'home' ? 'home' : 'projecten' })
   }
 
   function onOpen(item) {
-    go({ page: 'project', code: item.code, filter: route.filter })
+    const from = route.page === 'home' ? 'home' : 'projecten'
+    go({ page: 'project', code: item.code, filter: route.filter, sort: route.sort, from })
   }
 
   function onClose() {
-    go({ page: 'projecten', filter: route.filter })
+    const page = route.from === 'home' ? 'home' : 'projecten'
+    go({ page, filter: route.filter, sort: route.sort, from: page })
+    if (page === 'home') {
+      window.requestAnimationFrame(() => {
+        document.getElementById('projecten')?.scrollIntoView()
+      })
+    }
   }
 
-  const navPage = route.page === 'project' || route.page === 'beheer' ? 'projecten' : route.page
+  const onHome = route.page === 'home' || (route.page === 'project' && route.from === 'home')
+  const showArchive = onHome || route.page === 'projecten' || route.page === 'project'
+  const navPage = route.page === 'project' ? 'projecten' : route.page === 'home' ? '' : route.page
 
   return (
-    <div className="app">
+    <div className={`app${onHome ? ' app--home' : ''}`}>
       <Navbar page={navPage} logo={site.logo} onNavigate={onNavigate} />
-      <main>
+      {ready && onHome && (
+        <LandingHero projects={site.projects} title={site.footer?.name || 'MCd architectuur'} />
+      )}
+      <main className="app-main">
         {!ready && <p className="admin-status">Laden…</p>}
-        {ready && (route.page === 'projecten' || route.page === 'project') && (
+        {ready && showArchive && (
           <ProjectGrid
             projects={site.projects}
             filter={route.filter}
+            sort={route.sort}
             onFilter={onFilter}
+            onSort={onSort}
             onOpen={onOpen}
           />
         )}
