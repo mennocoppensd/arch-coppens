@@ -13,7 +13,7 @@ export const DEFAULT_THEME = {
 export function defaultSite() {
   return {
     theme: { ...DEFAULT_THEME },
-    logo: '/logo.jpg',
+    logo: '/logo.png',
     footer: {
       name: 'MCd architectuur',
       address: 'Hofveld 8a, 1730 Asse',

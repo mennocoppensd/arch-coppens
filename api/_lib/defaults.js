@@ -57,7 +57,7 @@ export function defaultSite() {
       white: '#ffffff',
       overlay: '#121212',
     },
-    logo: '/logo.jpg',
+    logo: '/logo.png',
     footer: {
       name: 'MCd architectuur',
       address: 'Hofveld 8a, 1730 Asse',

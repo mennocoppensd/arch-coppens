@@ -1,4 +1,4 @@
-import { useEffect, useMemo, useState } from 'react'
+import { useEffect, useMemo, useRef, useState } from 'react'
 import heroPhotos from '../data/hero.json'
 import { isHeroQuality, isUploadedPhoto, measurePhoto } from '../lib/hero'
 import { mediaSrc } from '../lib/media'
@@ -14,22 +14,31 @@ function collectUploads(projects) {
   return [...new Set(photos)]
 }
 
-function shuffle(items) {
-  const next = [...items]
-  for (let i = next.length - 1; i > 0; i -= 1) {
-    const j = Math.floor(Math.random() * (i + 1))
-    ;[next[i], next[j]] = [next[j], next[i]]
+function pickRandom(pool, avoid, seen) {
+  if (!pool.length) return null
+  let unused = pool.filter((photo) => photo !== avoid && !seen.has(photo))
+  if (!unused.length) {
+    seen.clear()
+    unused = pool.filter((photo) => photo !== avoid)
   }
+  const choices = unused.length ? unused : pool
+  const next = choices[Math.floor(Math.random() * choices.length)]
+  seen.add(next)
   return next
+}
+
+function startShow(pool) {
+  const seen = new Set()
+  const current = pickRandom(pool, null, seen)
+  const upcoming = pickRandom(pool, current, seen)
+  return { previous: null, current, upcoming, seen }
 }
 
 export default function LandingHero({ projects, title }) {
   const [uploads, setUploads] = useState([])
-  const slides = useMemo(
-    () => shuffle([...heroPhotos, ...uploads]).slice(0, 24),
-    [uploads],
-  )
-  const [index, setIndex] = useState(0)
+  const pool = useMemo(() => [...new Set([...heroPhotos, ...uploads])], [uploads])
+  const show = useRef(startShow(heroPhotos))
+  const [frame, setFrame] = useState(show.current)
   const [showCue, setShowCue] = useState(false)
 
   useEffect(() => {
@@ -49,36 +58,42 @@ export default function LandingHero({ projects, title }) {
   }, [projects])
 
   useEffect(() => {
+    show.current = startShow(pool)
+    setFrame(show.current)
+  }, [pool])
+
+  useEffect(() => {
     const cue = window.setTimeout(() => setShowCue(true), 3000)
     return () => window.clearTimeout(cue)
   }, [])
 
   useEffect(() => {
-    setIndex(0)
-  }, [slides])
-
-  useEffect(() => {
-    if (slides.length < 2) return undefined
+    if (pool.length < 2) return undefined
     const timer = window.setInterval(() => {
-      setIndex((current) => (current + 1) % slides.length)
+      const seen = show.current.seen
+      const current = show.current.upcoming
+      const upcoming = pickRandom(pool, current, seen)
+      show.current = {
+        previous: show.current.current,
+        current,
+        upcoming,
+        seen,
+      }
+      setFrame(show.current)
     }, 5500)
     return () => window.clearInterval(timer)
-  }, [slides.length])
+  }, [pool])
 
   function scrollDown() {
     document.getElementById('projecten')?.scrollIntoView({ behavior: 'smooth' })
   }
 
-  const current = slides[index]
-  const previous = slides.length > 1 ? slides[(index - 1 + slides.length) % slides.length] : null
-  const upcoming = slides.length > 1 ? slides[(index + 1) % slides.length] : null
-
   return (
     <section className="hero" aria-label="Selectie uit het projectarchief">
-      {[...new Set([previous, current, upcoming].filter(Boolean))].map((slide) => (
+      {[...new Set([frame.previous, frame.current, frame.upcoming].filter(Boolean))].map((slide) => (
         <img
           key={slide}
-          className={slide === current ? 'on' : ''}
+          className={slide === frame.current ? 'on' : ''}
           src={mediaSrc(slide)}
           alt=""
         />

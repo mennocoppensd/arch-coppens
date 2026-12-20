@@ -30,23 +30,28 @@ button {
 a { text-underline-offset: 4px; }
 
 .app {
-  max-width: 1240px;
-  margin: 0 auto;
-  padding: 0 4vw 32px;
+  max-width: none;
+  margin: 0;
+  padding: 0 0 32px;
 }
 
 .nav {
+  position: sticky;
+  top: 0;
+  z-index: 5;
+  width: 100%;
+  background: var(--white);
+  border-bottom: 1px solid var(--line);
+}
+
+.nav-inner {
   display: flex;
   align-items: center;
   justify-content: space-between;
   gap: 24px;
-  padding: 28px 0 22px;
-  border-bottom: 1px solid var(--line);
-  position: sticky;
-  top: 0;
-  background: rgba(255, 255, 255, 0.94);
-  backdrop-filter: blur(10px);
-  z-index: 5;
+  max-width: 1240px;
+  margin: 0 auto;
+  padding: 28px 4vw 22px;
 }
 
 .logo-btn img {
@@ -60,6 +65,15 @@ a { text-underline-offset: 4px; }
   flex-wrap: wrap;
   gap: 8px 18px;
   justify-content: flex-end;
+}
+
+.app-main,
+.site-footer {
+  max-width: 1240px;
+  margin-left: auto;
+  margin-right: auto;
+  padding-left: 4vw;
+  padding-right: 4vw;
 }
 
 .nav nav button {
@@ -118,21 +132,6 @@ a { text-underline-offset: 4px; }
   color: var(--ink);
   font: inherit;
   padding: 2px 0;
-}
-
-.app--home {
-  max-width: none;
-  padding: 0 0 32px;
-}
-
-.app--home .nav,
-.app--home .app-main,
-.app--home .site-footer {
-  max-width: 1240px;
-  margin-left: auto;
-  margin-right: auto;
-  padding-left: 4vw;
-  padding-right: 4vw;
 }
 
 .app--home .site-footer { margin-top: 8px; }
@@ -461,7 +460,7 @@ a { text-underline-offset: 4px; }
 
 @media (max-width: 860px) {
   .grid { grid-template-columns: repeat(2, 1fr); }
-  .nav { align-items: flex-start; flex-direction: column; gap: 14px; }
+  .nav-inner { align-items: flex-start; flex-direction: column; gap: 14px; }
   .archive { scroll-margin-top: 150px; }
   .info h1 { font-size: 32px; }
 }
